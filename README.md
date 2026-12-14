@@ -29,3 +29,4 @@ The hero logo is now inline vector (SVG) so it stays sharp on every screen. On o
 ## Latest update
 Single phone number +973 3991 1287 is used for Call, WhatsApp, the phone row and the contact file. Save contact and Share now sit at the top; the contact file includes the name field, company flag and logo photo. Text is 11px or larger, spacing follows a 4/8/12/16/24/32/48 scale, and the card is capped at 520px wide on desktop. After the logo animation every detail fades in one after another.
 - Social links: LinkedIn (company/ece-groups) and Instagram (@ece.groups) sit below the expertise box and are also saved in the contact file.
+- Faster reveal: details start fading in 0.5s after opening (40ms apart, 0.5s each) and are all visible by about 1.5s, while the penguin is still walking.
