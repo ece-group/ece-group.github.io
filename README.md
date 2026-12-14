@@ -25,3 +25,7 @@ Mobile-first digital contact card for ECE Group Co. W.L.L, Kingdom of Bahrain.
 2. In GitHub, open **Settings → Pages**.
 3. Select the desired branch and `/ (root)` folder, then save.
 4. Open the generated Pages URL on a phone and test Call, Email, Website, Directions, and Save contact.
+
+
+## Logo reveal animation
+The penguin logo uses a one-time, sub-second reveal when the card loads, with a subtle ring accent. The decorative hero rings remain static, and the reveal is disabled for visitors who prefer reduced motion. No animation library or external script is required.
